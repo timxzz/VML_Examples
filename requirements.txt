@@ -3,7 +3,7 @@ openai
 tqdm
 wandb
 matplotlib
-sklearn
+scikit-learn
 scipy
 argparse
 numpy
