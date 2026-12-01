@@ -462,10 +462,9 @@ else:
 
 if hp["base_url"] is None:
     tags.append('openai')
-elif "http://172.22." in hp['base_url']:
-    tags.append('llama')
 else:
-    raise ValueError("Unknown API base_url")
+    # Any custom base_url is the vLLM endpoint from Step 1 (b) of the README
+    tags.append('llama')
 
 
 
